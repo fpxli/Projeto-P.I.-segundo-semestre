@@ -15,5 +15,7 @@ export class HeaderComponent {
 		{ label: 'Cadastro', link: '/cadastro' },
 		{ label: 'Login', link: '/login' },
 		{ label: 'Sobre', link: '/sobre' },
+		{ label: 'Perfil', link: '/perfil' },
+		{ label: 'Carrinho', link: '/carrinho' },
 	];
 }
