@@ -1,6 +1,13 @@
 {
   "name": "pi-project-s2",
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "name": "Raul Soares",
+      "email": "raulrodriguessoares@gmail.com",
+      "url": "https://github.com/raulrsoares"
+    }
+  ],
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
