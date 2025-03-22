@@ -1,0 +1,16 @@
+@if (label) {
+<label>{{ label }}</label>
+}
+<input
+	[type]="type"
+	[placeholder]="placeholder"
+	[disabled]="disabled"
+	[ngClass]="inputClass"
+	[value]="value"
+	(input)="handleInput($event)"
+	[required]="required"
+/>
+
+@if (errorMessage) {
+<p class="error-message">{{ errorMessage }}</p>
+}
