@@ -1,0 +1,7 @@
+<button [ngClass]="btnClass" [disabled]="disabled" (click)="onClick()">
+	{{ label }}
+</button>
+
+@if (errorMessage) {
+<p class="error-message">{{ errorMessage }}</p>
+}
