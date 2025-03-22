@@ -1,1 +1,56 @@
-<p>register works!</p>
+<app-input label="Nome" placeholder="Digite seu nome" [(ngModel)]="user.name">
+</app-input>
+<app-input
+	label="Sobrenome"
+	placeholder="Digite seu sobrenome"
+	[(ngModel)]="user.lastName"
+>
+</app-input>
+
+<app-input
+	label="E-mail"
+	placeholder="Digite seu E-mail"
+	[(ngModel)]="user.email"
+	(ngModelChange)="onEmailChange($event)"
+	[errorMessage]="emailError"
+>
+</app-input>
+
+<app-input
+	label="CPF"
+	placeholder="Digite seu CPF"
+	[(ngModel)]="user.cpf"
+	[errorMessage]="cpfError"
+	(ngModelChange)="onCpfChange($event)"
+>
+</app-input>
+
+<app-input
+	label="Senha"
+	type="password"
+	placeholder="Digite sua senha"
+	inputClass="custom-password"
+	[(ngModel)]="user.password"
+	[disabled]="passwordIsDisabled"
+>
+</app-input>
+
+<app-input
+	label="Senha novamente"
+	type="password"
+	placeholder="Digite sua senha novamente"
+	inputClass="custom-password"
+	[(ngModel)]="user.passwordRetry"
+	[disabled]="passwordIsDisabled"
+	(ngModelChange)="onPasswordRetryChange($event)"
+	[errorMessage]="passwordRepeatError"
+>
+</app-input>
+
+<app-button
+	label="Cadastrar"
+	btnClass="btn-primary"
+	[disabled]="loginIsDisabled"
+	(clicked)="cadastrar()"
+	[errorMessage]="errorMessage"
+></app-button>
