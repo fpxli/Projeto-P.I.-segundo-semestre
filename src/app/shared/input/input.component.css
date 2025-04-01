@@ -5,6 +5,7 @@ input {
 	border-radius: 5px;
 	outline: none;
 	width: 100%;
+	margin-bottom: 15px;
 }
 
 .default-input {

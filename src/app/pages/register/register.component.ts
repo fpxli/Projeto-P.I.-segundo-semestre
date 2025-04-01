@@ -80,7 +80,7 @@ export class RegisterComponent {
 		if (
 			this.emailIsInvalid ||
 			this.cpfIsInvalid ||
-			this.user.password != this.user.passwordRetry
+			this.user.password !== this.user.passwordRetry
 		) {
 			return;
 		}
@@ -88,4 +88,5 @@ export class RegisterComponent {
 		console.log('salvar');
 		console.log(this.user.email);
 	}
+	
 }
