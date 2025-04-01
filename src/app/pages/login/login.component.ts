@@ -25,15 +25,27 @@ export class LoginComponent {
 	}
 
 	get passwordIsDisabled(): boolean {
-		return this.user.email.trim() === '';
+		if (this.emailError !== '') {
+			return true;
+		}
+		if (this.user.email.trim() === '') {
+			return true;
+		}
+		return false;
 	}
 
 	get emailIsInvalid(): boolean {
-		return this.user.email.trim() === '' || !this.user.email.includes('@');
+		return this.validators.validarEmail(this.user.email) == '';
 	}
 
 	get loginIsDisabled(): boolean {
-		return this.user.email.trim() === '' || this.user.password.trim() === '';
+		if (this.emailError !== '') {
+			return true;
+		}
+		if (this.user.email.trim() === '' || this.user.password.trim() === '') {
+			return true;
+		}
+		return false;
 	}
 
 	salvar() {
