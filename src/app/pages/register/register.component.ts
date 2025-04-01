@@ -52,23 +52,35 @@ export class RegisterComponent {
 	}
 
 	get passwordIsDisabled(): boolean {
-		return (
+		if (this.emailError !== '' || this.cpfError !== '') {
+			return true;
+		}
+		if (
 			this.user.email.trim() === '' ||
 			this.user.cpf === '' ||
 			this.user.name.trim() === '' ||
 			this.user.lastName.trim() === ''
-		);
+		) {
+			return true;
+		}
+		return false;
 	}
 
 	get loginIsDisabled(): boolean {
-		return this.user.email.trim() === '' || this.user.password.trim() === '';
+		if (this.passwordRepeatError !== '') {
+			return true;
+		}
+		if (this.user.email.trim() === '' || this.user.password.trim() === '') {
+			return true;
+		}
+		return false;
 	}
 
 	cadastrar() {
 		if (
 			this.emailIsInvalid ||
 			this.cpfIsInvalid ||
-			this.user.password != this.user.passwordRetry
+			this.user.password !== this.user.passwordRetry
 		) {
 			return;
 		}
@@ -76,4 +88,5 @@ export class RegisterComponent {
 		console.log('salvar');
 		console.log(this.user.email);
 	}
+	
 }
