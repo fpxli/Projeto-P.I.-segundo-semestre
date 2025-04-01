@@ -1,11 +1,28 @@
 <div class="login-container">
-	<div class="login-form">
-		<app-input label="E-mail" placeholder="Digite seu E-mail" type="email" [(ngModel)]="user.email"
-			(ngModelChange)="onEmailChange($event)" [errorMessage]="emailError"></app-input>
+<app-input
+	label="E-mail"
+	placeholder="Digite seu E-mail"
+	type="email"
+	[(ngModel)]="user.email"
+	(ngModelChange)="onEmailChange($event)"
+	[errorMessage]="emailError"
+>
+</app-input>
 
-		<app-input label="Senha" type="password" placeholder="Digite sua senha" inputClass="custom-password"
-			[(ngModel)]="user.password" [disabled]="passwordIsDisabled"></app-input>
+<app-input
+	label="Senha"
+	type="password"
+	placeholder="Digite sua senha"
+	inputClass="custom-password"
+	[(ngModel)]="user.password"
+	[disabled]="passwordIsDisabled"
+>
+</app-input>
 
-		<app-button label="Login" btnClass="btn-primary" [disabled]="loginIsDisabled" (clicked)="salvar()"></app-button>
-	</div>
+<app-button
+	label="Login"
+	btnClass="btn-primary"
+	[disabled]="loginIsDisabled"
+	(clicked)="salvar()"
+></app-button>
 </div>
