@@ -6,6 +6,7 @@ import { RegisterComponent } from './pages/register/register.component';
 import { ProfileComponent } from './pages/profile/profile.component';
 import { CartComponent } from './pages/cart/cart.component';
 import { ProductComponent } from './pages/product/product.component';
+import { LandingPageComponent } from './pages/landing-page/landing-page.component';
 
 export const routes: Routes = [
 	{ path: '', component: HomeComponent },
@@ -14,5 +15,6 @@ export const routes: Routes = [
 	{ path: 'sobre', component: AboutComponent },
 	{ path: 'perfil', component: ProfileComponent },
 	{ path: 'carrinho', component: CartComponent },
+	{ path: 'promo', component: LandingPageComponent },
 	{ path: 'product/:str', component: ProductComponent },
 ];
