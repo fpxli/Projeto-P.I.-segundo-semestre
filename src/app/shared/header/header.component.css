@@ -1,38 +1,71 @@
+/* Header (barra de navegação) */
 nav {
-	background-color: #ccc;
-	padding: 10px;
+	background-color: #f8f9fa;
+	padding: 12px 24px;
 	display: flex;
 	justify-content: right;
+	align-items: center;
+	box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+	font-family: 'Segoe UI', 'Inter', sans-serif;
+	position: relative;
+	z-index: 10;
 }
 
+/* Lista de links */
 nav ul {
 	list-style: none;
-	padding: 0;
 	margin: 0;
+	padding: 0;
 	display: flex;
-	gap: 15px;
+	gap: 20px;
 }
 
+/* Cada item */
 nav ul li {
 	display: inline-block;
 }
 
+/* Estilo dos links */
 nav ul li a {
 	text-decoration: none;
-	color: #333;
-	font-size: 14px;
-	padding: 5px 15px;
-	border-radius: 4px;
-	transition: background 0.3s, color 0.3s;
+	color: #222;
+	font-size: 15px;
+	font-weight: 500;
+	padding: 8px 16px;
+	border-radius: 6px;
+	transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 nav ul li a:hover {
-	background-color: #555;
-	color: white;
+	background-color: #e2e6ea;
+	color: #000;
 }
 
-nav .logo {
+/* Logo fixa no canto */
+.logo {
 	position: fixed;
-	top: 10px;
-	left: 10px;
+	top: 0;
+	left: 0;
+	z-index: 1000;
+	background-color: #fff;
+	padding: 10px 16px;
+	display: flex;
+	align-items: center;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+	border-bottom-right-radius: 8px;
+}
+
+/* Imagem da logo */
+.logo-img {
+	height: 40px;
+	width: auto;
+	object-fit: contain;
+}
+
+
+header img {
+    width: 150px; /* Define a largura da logo */
+    height: auto; /* Mantém a proporção */
+    display: block;
+    margin: 0 auto; /* Centraliza a logo */
 }

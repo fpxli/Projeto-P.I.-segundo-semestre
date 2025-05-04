@@ -7,6 +7,8 @@ import { CartComponent } from './pages/cart/cart.component';
 import { ProductComponent } from './pages/product/product.component';
 import { HomeComponent } from './pages/home/home.component';
 import { LandingPageComponent } from './pages/landing-page/landing-page.component';
+import { ListProductComponent } from './pages/list-product/list-product.component';
+import { RegisterProductComponent } from './pages/register-product/register-product.component';
 
 export const routes: Routes = [
 	{ path: '', component: LandingPageComponent },
@@ -16,4 +18,8 @@ export const routes: Routes = [
 	{ path: 'perfil', component: ProfileComponent },
 	{ path: 'carrinho', component: CartComponent },
 	{ path: 'product/:str', component: ProductComponent },
+	{ path: 'listagem', component: ListProductComponent },
+	{ path: 'cadastro-produto', component: RegisterProductComponent },
+	{ path: 'alterar-produto/:id', component: RegisterProductComponent },
+	
 ];

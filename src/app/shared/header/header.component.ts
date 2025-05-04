@@ -1,13 +1,15 @@
+import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
 	selector: 'app-header',
-	imports: [RouterLink],
+	imports: [RouterLink,CommonModule],
 	templateUrl: './header.component.html',
 	styleUrl: './header.component.css',
 })
 export class HeaderComponent {
+	
 	showLogo: boolean = true;
 
 	labelsMenu = [
@@ -18,4 +20,6 @@ export class HeaderComponent {
 		{ label: 'Perfil', link: '/perfil' },
 		{ label: 'Carrinho', link: '/carrinho' },
 	];
+
+	
 }
