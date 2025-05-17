@@ -3,10 +3,10 @@ nav {
 	background-color: #f8f9fa;
 	padding: 12px 24px;
 	display: flex;
-	justify-content: right;
+	justify-content: flex-end; /* corrigido */
 	align-items: center;
 	box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
-	font-family: 'Segoe UI', 'Inter', sans-serif;
+	font-family: "Segoe UI", "Inter", sans-serif;
 	position: relative;
 	z-index: 10;
 }
@@ -20,9 +20,10 @@ nav ul {
 	gap: 20px;
 }
 
-/* Cada item */
+/* Cada item do menu */
 nav ul li {
-	display: inline-block;
+	display: inline-flex; /* inline-flex para alinhar itens */
+	align-items: center;
 }
 
 /* Estilo dos links */
@@ -34,11 +35,20 @@ nav ul li a {
 	padding: 8px 16px;
 	border-radius: 6px;
 	transition: background-color 0.3s ease, color 0.3s ease;
+
+	display: flex; /* para alinhar ícone e texto */
+	align-items: center;
+	gap: 8px; /* espaço entre ícone e texto */
 }
 
 nav ul li a:hover {
 	background-color: #e2e6ea;
 	color: #000;
+}
+
+/* Ícone do menu */
+nav ul li a i {
+	font-size: 1rem;
 }
 
 /* Logo fixa no canto */
@@ -62,10 +72,9 @@ nav ul li a:hover {
 	object-fit: contain;
 }
 
-
 header img {
-    width: 150px; /* Define a largura da logo */
-    height: auto; /* Mantém a proporção */
-    display: block;
-    margin: 0 auto; /* Centraliza a logo */
+	width: 150px; /* Define a largura da logo */
+	height: auto;
+	display: block;
+	margin: 0 auto;
 }

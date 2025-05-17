@@ -1,18 +1,37 @@
-<div class="catalog-container">
-	<div class="card" *ngFor="let produto of produtos">
-		<img
-			class="card-img"
-			src="https://via.placeholder.com/300x200"
-			alt="Imagem do Produto"
-		/>
-		<div class="card-body">
-			<h3 class="card-title">{{ produto.nome }}</h3>
-			<p class="card-description">{{ produto.descricao }}</p>
-			<p class="card-price">R$ {{ produto.preco | number : "1.2-2" }}</p>
-		</div>
-		<div class="card-actions">
-			<button class="btn-primary">Comprar</button>
-			<button class="btn-secondary">Detalhes</button>
+<!-- Campo de busca -->
+<div class="search-container">
+	<input
+		type="text"
+		placeholder="Buscar produto..."
+		[(ngModel)]="filtro"
+		class="search-input"
+	/>
+</div>
+
+<!-- Catálogo de produtos ou mensagem alternativa -->
+<ng-container *ngIf="produtosFiltrados().length > 0; else nenhumEncontrado">
+	<div class="catalog-container">
+		<div class="card" *ngFor="let produto of produtosFiltrados()">
+			<img
+				class="card-img"
+				src="https://via.placeholder.com/300x200"
+				alt="Imagem do Produto"
+			/>
+			<div class="card-body">
+				<h3 class="card-title">{{ produto.nome }}</h3>
+				<p class="card-description">{{ produto.categoria }}</p>
+				<p class="card-description">{{ produto.descricao }}</p>
+				<p class="card-price">R$ {{ produto.preco | number : "1.2-2" }}</p>
+			</div>
+			<div class="card-actions">
+				<button class="btn-primary">Comprar</button>
+				<button class="btn-secondary">Detalhes</button>
+			</div>
 		</div>
 	</div>
-</div>
+</ng-container>
+
+<!-- Template de fallback -->
+<ng-template #nenhumEncontrado>
+	<p class="no-results">Nenhum produto encontrado.</p>
+</ng-template>
