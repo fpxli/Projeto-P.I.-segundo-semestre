@@ -1,0 +1,43 @@
+<div class="produto-container" *ngIf="produto; else notFound">
+	<div class="produto-header">
+		<h1 class="produto-titulo">{{ produto.nome }}</h1>
+		<button type="button" class="voltar-link" onclick="history.back()">
+			← Voltar à página anterior
+		</button>
+	</div>
+
+	<div class="produto-body">
+		<!-- CSS DA IMAGEM JA TA FEITO -->
+		<div class="produto-imagem">
+			<!-- ADICIONAR IMAGEM NO JSON DEPOIS -->
+			<img
+				src="https://via.placeholder.com/400x300?text=Imagem+do+Produto"
+				alt="{{ produto.nome }}"
+			/>
+		</div>
+
+		<!-- Coluna dos detalhes -->
+		<div class="produto-info">
+			<p class="produto-descricao">{{ produto.descricao }}</p>
+
+			<div class="produto-preco">
+				<span class="label">Preço:</span>
+				<span class="valor">R$ {{ produto.preco | number : "1.2-2" }}</span>
+			</div>
+
+			<div class="produto-categoria-estoque">
+				<div><span class="label">Categoria:</span> {{ produto.categoria }}</div>
+				<div><span class="label">Estoque:</span> {{ produto.estoque }}</div>
+			</div>
+
+			<button class="btn-compra">Comprar agora</button>
+		</div>
+	</div>
+</div>
+
+<ng-template #notFound>
+	<div class="produto-container">
+		<p class="not-found">Produto não encontrado.</p>
+		<a class="voltar-link" routerLink="/catalogo">← Voltar à lista</a>
+	</div>
+</ng-template>

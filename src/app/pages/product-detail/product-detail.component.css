@@ -1,0 +1,117 @@
+/* Container principal */
+.produto-container {
+	max-width: 1000px;
+	margin: 40px auto;
+	padding: 32px;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header com título e link de voltar */
+.produto-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 24px;
+}
+
+.produto-titulo {
+	font-size: 2.5rem;
+	color: #222;
+}
+
+.voltar-link {
+	font-size: 0.9rem;
+	color: #555;
+	text-decoration: none;
+	transition: color 0.2s;
+}
+.voltar-link:hover {
+	color: #000;
+}
+
+/* Corpo principal em grid */
+.produto-body {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 32px;
+}
+
+/* Imagem do produto */
+.produto-imagem {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.produto-imagem img {
+	max-width: 100%;
+	border-radius: 8px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Informações do produto */
+.produto-info {
+	display: flex;
+	flex-direction: column;
+}
+
+.produto-descricao {
+	font-size: 1.1rem;
+	line-height: 1.6;
+	color: #444;
+	margin-bottom: 24px;
+}
+
+/* Preço em destaque */
+.produto-preco {
+	display: flex;
+	align-items: baseline;
+	margin-bottom: 16px;
+}
+.produto-preco .label {
+	font-weight: 600;
+	margin-right: 8px;
+	color: #333;
+}
+.produto-preco .valor {
+	font-size: 2rem;
+	font-weight: 700;
+}
+
+/* Categoria e estoque */
+.produto-categoria-estoque {
+	display: flex;
+	gap: 40px;
+	font-size: 1rem;
+	margin-bottom: 32px;
+}
+.produto-categoria-estoque .label {
+	font-weight: 600;
+	color: #333;
+}
+
+/* Botão de compra */
+.btn-compra {
+	padding: 16px 24px;
+	font-size: 1.1rem;
+	font-weight: 600;
+	border: none;
+	border-radius: 8px;
+	background: #333; /* cor neutra <-> pode customizar */
+	color: #fff;
+	cursor: pointer;
+	transition: background 0.2s;
+	width: fit-content;
+}
+.btn-compra:hover {
+	background: #000;
+}
+
+/* Estado “não encontrado” */
+.not-found {
+	font-size: 1.2rem;
+	color: #777;
+	margin-bottom: 16px;
+}
