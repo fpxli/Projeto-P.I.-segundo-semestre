@@ -1,18 +1,15 @@
-<nav class="navbar">
-	<div class="navbar-container">
-		<div class="logo">
-			@if (showLogo) {
-			<a class="navbar-logo" href="/">Logo da Aplicação</a>
-			}
-		</div>
-		<ul class="navbar-list">
-			@for (item of labelsMenu; track item){
-			<li class="navbar-item">
-				<a [routerLink]="[item.link]">
-					{{ item.label }}
-				</a>
-			</li>
-			}
-		</ul>
+<nav>
+	<div class="logo">
+		<a routerLink="home">
+  			<img src="logo.png" alt="Logo da empresa" class="logo-img" />
+		</a>
 	</div>
+	<ul class="navbar-list">
+		<li *ngFor="let item of labelsMenu" class="navbar-item">
+			<a [routerLink]="item.link">
+				<i [class]="iconMap[item.label]"></i>
+				<span>{{ item.label }}</span>
+			</a>
+		</li>
+	</ul>
 </nav>
