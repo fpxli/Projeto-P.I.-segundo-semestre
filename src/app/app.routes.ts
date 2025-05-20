@@ -10,6 +10,7 @@ import { LandingPageComponent } from './pages/landing-page/landing-page.componen
 import { ListProductComponent } from './pages/list-product/list-product.component';
 import { RegisterProductComponent } from './pages/register-product/register-product.component';
 import { ProductCatalogComponent } from './pages/product-catalog/product-catalog.component';
+import { ProductDetailComponent } from './pages/product-detail/product-detail.component';
 
 export const routes: Routes = [
 	{ path: '', component: LandingPageComponent },
@@ -24,4 +25,5 @@ export const routes: Routes = [
 	{ path: 'cadastro-produto', component: RegisterProductComponent },
 	{ path: 'alterar-produto/:id', component: RegisterProductComponent },
 	{ path: 'catalogo', component: ProductCatalogComponent },
-];
+	{ path: 'produto/:id', component: ProductDetailComponent },
+	];
