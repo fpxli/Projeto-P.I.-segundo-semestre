@@ -11,7 +11,7 @@ import { RouterModule, Router } from '@angular/router';
 })
 export class HomeComponent {
   carrosselImagens = [
-    'banner1.jpg',
+    'banner1.png',
     'banner2.jpg',
     'banner3.jpg',
   ];
