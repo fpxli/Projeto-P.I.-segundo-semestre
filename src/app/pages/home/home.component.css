@@ -1,0 +1,107 @@
+.homepage {
+  font-family: 'Segoe UI', sans-serif;
+  padding: 0;
+  margin: 0;
+}
+h1 {
+  font-size: 70px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 5px;
+  font-weight: bold;
+  position: relative;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.carrossel {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+}
+
+.carrossel-slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.7s ease-in-out;
+}
+
+.carrossel-slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.carrossel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carrossel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0);
+  color: white;
+  border: none;
+  font-size: 24px;
+  cursor:pointer;
+  padding: 10px;
+  z-index: 2;
+}
+
+.carrossel .prev {
+  left: 10px;
+}
+
+.carrossel .next {
+  right: 10px;
+}
+
+.categories {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 2rem auto;
+  max-width: 1200px;
+  flex-wrap: wrap;
+  padding: 0 1rem;
+}
+
+.categorias {
+  flex: 1 1 18%;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.categorias img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: filter 0.3s ease;
+}
+
+.categorias:hover {
+  transform: translateY(-5px);
+}
+
+.categorias:hover img {
+  filter: brightness(0.8);
+}
+
+.label {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+}

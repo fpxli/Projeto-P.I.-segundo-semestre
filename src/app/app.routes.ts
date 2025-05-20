@@ -13,6 +13,7 @@ import { ProductCatalogComponent } from './pages/product-catalog/product-catalog
 
 export const routes: Routes = [
 	{ path: '', component: LandingPageComponent },
+	{ path: 'home', component: HomeComponent },
 	{ path: 'login', component: LoginComponent },
 	{ path: 'cadastro', component: RegisterComponent },
 	{ path: 'sobre', component: AboutComponent },
@@ -23,5 +24,4 @@ export const routes: Routes = [
 	{ path: 'cadastro-produto', component: RegisterProductComponent },
 	{ path: 'alterar-produto/:id', component: RegisterProductComponent },
 	{ path: 'catalogo', component: ProductCatalogComponent },
-	
 ];

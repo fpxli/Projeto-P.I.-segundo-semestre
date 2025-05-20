@@ -1,1 +1,21 @@
-<p>home works!</p>
+
+<div class="homepage">
+  <!-- Carrossel -->
+  <div class="carrossel">
+    <div class="carrossel-slide" *ngFor="let image of carrosselImagens; let i = index" [class.active]="i === currentSlide">
+      <img [src]="image" alt="Banner {{ i + 1 }}" />
+    </div>
+    <button class="prev" (click)="prevSlide()">&#10094;</button>
+    <button class="next" (click)="nextSlide()">&#10095;</button>
+  </div>
+
+      <h1>CONFIRA NOSSOS PRODUTOS</h1>
+
+
+  <!-- Categorias -->
+  <div class="categories">
+    <div class="categorias" *ngFor="let category of categories" (click)="goToCategory(category.route)">
+      <img [src]="category.image" [alt]="category.name" />
+      <div class="label">{{ category.name }}</div>
+    </div>
+  </div>

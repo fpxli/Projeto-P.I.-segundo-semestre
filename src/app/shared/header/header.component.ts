@@ -18,7 +18,7 @@ export class HeaderComponent {
 	showLogo: boolean = true;
 
 	labelsMenu = [
-		{ label: 'Home', link: '/' },
+		{ label: 'Home', link: '/home' },
 		{ label: 'Cadastro', link: '/cadastro' },
 		{ label: 'Login', link: '/login' },
 		{ label: 'Sobre', link: '/sobre' },

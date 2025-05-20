@@ -42,13 +42,13 @@
 }
 
 .footer-section ul li a {
-	color: #ffc107;
+	color: #ffffff;
 	text-decoration: none;
 	transition: color 0.3s;
 }
 
 .footer-section ul li a:hover {
-	color: white;
+	color: rgb(212, 212, 212);
 }
 
 .social-icons {

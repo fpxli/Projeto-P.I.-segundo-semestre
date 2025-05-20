@@ -30,7 +30,7 @@
   .custom-button {
     width: 100%;
     padding: 8px;
-    background: #0056b3;
+    background-color: #0279f8;
     color: white;
     font-size: 14px;
     border: none;
@@ -40,7 +40,7 @@
   }
   
   .custom-button:hover {
-    background: #004494;
+    background-color: #7948ff;
   }
   
   .custom-button[disabled] {
