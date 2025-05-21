@@ -13,9 +13,9 @@ import { CommonModule } from '@angular/common';
 })
 export class RegisterProductComponent {
 	titulo = 'Cadastro de Produtos';
-
 	produtoId?: number;
 	produto: Produto = {} as Produto;
+	erros: string[] = [];
 
 	constructor(
 		private service: ProdutoService,
@@ -39,7 +39,42 @@ export class RegisterProductComponent {
 	}
 
 	submeter() {
-		console.log('submeter() chamado com:', this.produto);
+		this.erros = [];
+
+		if (!this.produto.nome || this.produto.nome.trim().length < 2) {
+			this.erros.push(
+				'O nome do produto é obrigatório e deve ter ao menos 2 caracteres.'
+			);
+		}
+
+		if (!this.produto.descricao || this.produto.descricao.trim().length < 5) {
+			this.erros.push(
+				'A descrição é obrigatória e deve ter ao menos 5 caracteres.'
+			);
+		}
+
+		if (this.produto.preco === undefined || this.produto.preco <= 0) {
+			this.erros.push('O preço deve ser um número positivo maior que zero.');
+		}
+
+		if (!this.produto.categoria || this.produto.categoria.trim().length < 3) {
+			this.erros.push(
+				'A categoria é obrigatória e deve ter ao menos 3 caracteres.'
+			);
+		}
+
+		if (this.produto.estoque === undefined || this.produto.estoque < 0) {
+			this.erros.push('O estoque deve ser zero ou um número positivo.');
+		}
+
+		if (!this.produto.imagemBase64) {
+			this.erros.push('É necessário selecionar uma imagem do produto.');
+		}
+
+		if (this.erros.length > 0) {
+			return; // Interrompe o envio se houver erros
+		}
+
 		if (this.produtoId) {
 			this.service.editar(this.produto).subscribe(() => {
 				this.router.navigate(['listagem']);

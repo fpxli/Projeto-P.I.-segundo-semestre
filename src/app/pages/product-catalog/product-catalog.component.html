@@ -16,6 +16,7 @@
 				class="card-img"
 				[src]="produto.imagem || produto.imagemBase64"
 				alt="Imagem do Produto"
+				(click)="verDetalhes(produto.id!)"
 			/>
 			<div class="card-body">
 				<h3 class="card-title">{{ produto.nome }}</h3>
