@@ -53,7 +53,7 @@ nav ul li a i {
 
 /* Logo fixa no canto */
 .logo {
-	position: fixed;
+	position: absolute;
 	top: 0;
 	left: 50px;
 	z-index: 1000;
@@ -70,6 +70,7 @@ nav ul li a i {
 	width: auto;
 	object-fit: contain;
 }
+
 
 header img {
 	width: 150px; /* Define a largura da logo */
