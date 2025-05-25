@@ -6,3 +6,12 @@ export interface Produto {
 	categoria: string;
 	estoque: number;
 }
+
+export interface Carrinho {
+	id?: number | string;
+	customerId: number;
+	productId: number;
+	quantidade: number;
+	nome: string;
+	price: number;
+}

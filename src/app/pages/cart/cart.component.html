@@ -1,15 +1,15 @@
 <h2>Carrinho de Compras</h2>
 
 <div *ngIf="cartItems.length === 0">
-  <p>Seu carrinho está vazio.</p>
+	<p>Seu carrinho está vazio.</p>
 </div>
 
 <div *ngFor="let item of cartItems" class="cart-item">
-  <p>{{ item.nome }} - {{ item.quantidade }} x R$ {{ item.preco }}</p>
-  <button (click)="removerDoCarrinho(item)">Remover</button>
+	<p>{{ item.nome }} - {{ item.quantidade }} x R$ {{ item.price }}</p>
+	<button (click)="removerDoCarrinho(item)">Remover</button>
 </div>
 
 <div *ngIf="cartItems.length > 0">
-  <h3>Total: R$ {{ calcularTotal() }}</h3>
-  <button (click)="finalizarCompra()">Finalizar Compra</button>
+	<h3>Total: R$ {{ calcularTotal() }}</h3>
+	<button (click)="finalizarCompra()">Finalizar Compra</button>
 </div>

@@ -24,9 +24,12 @@
 				<p class="card-price">R$ {{ produto.preco | number : "1.2-2" }}</p>
 			</div>
 			<div class="card-actions">
-				<button class="btn-primary">Comprar</button>
-				<button class="btn-secondary" (click)="verDetalhes(produto.id!)">Detalhes</button>
-
+				<button class="btn-primary" (click)="adicionarCarrinho(produto.id!)">
+					Comprar
+				</button>
+				<button class="btn-secondary" (click)="verDetalhes(produto.id!)">
+					Detalhes
+				</button>
 			</div>
 		</div>
 	</div>
