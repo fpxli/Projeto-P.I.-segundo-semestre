@@ -8,14 +8,37 @@
 	/>
 </div>
 
+<!-- Filtros adicionais -->
+<div class="filters-container">
+	<input
+		type="number"
+		[(ngModel)]="minPreco"
+		placeholder="Preço mínimo"
+		class="filter-input"
+	/>
+
+	<input
+		type="number"
+		[(ngModel)]="maxPreco"
+		placeholder="Preço máximo"
+		class="filter-input"
+	/>
+
+	<select [(ngModel)]="categoriaSelecionada" class="filter-select">
+		<option value="">Todas as categorias</option>
+		<option *ngFor="let cat of categorias" [value]="cat">{{ cat }}</option>
+	</select>
+</div>
+
 <!-- Catálogo de produtos ou mensagem alternativa -->
 <ng-container *ngIf="produtosFiltrados().length > 0; else nenhumEncontrado">
 	<div class="catalog-container">
 		<div class="card" *ngFor="let produto of produtosFiltrados()">
 			<img
 				class="card-img"
-				src="https://via.placeholder.com/300x200"
+				[src]="produto.imagem || produto.imagemBase64"
 				alt="Imagem do Produto"
+				(click)="verDetalhes(produto.id!)"
 			/>
 			<div class="card-body">
 				<h3 class="card-title">{{ produto.nome }}</h3>
@@ -24,7 +47,7 @@
 				<p class="card-price">R$ {{ produto.preco | number : "1.2-2" }}</p>
 			</div>
 			<div class="card-actions">
-				<button class="btn-primary" (click)="adicionarCarrinho(produto.id!)">
+        <button class="btn-primary" (click)="adicionarCarrinho(produto.id!)">
 					Comprar
 				</button>
 				<button class="btn-secondary" (click)="verDetalhes(produto.id!)">

@@ -1,55 +1,55 @@
 .register-container {
-    width: 90%;
-    max-width: 400px;
-    margin: 50px auto;
-    padding: 15px;
-    background: #f9f9f9;
-    border-radius: 8px;
-    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
-  }
-  
-  h2 {
-    text-align: center;
-    font-size: 20px;
-    color: #444;
-    margin-bottom: 15px;
-  }
-  
-  .custom-input {
-    display: block;
-    margin-bottom: 10px;
-    font-family: Arial, sans-serif;
-  }
-  
-  .custom-password {
-    border: 1px solid #bbb;
-    padding: 6px;
-    border-radius: 4px;
-  }
-  
-  .custom-button {
-    width: 100%;
-    padding: 8px;
-    background-color: #0279f8;
-    color: white;
-    font-size: 14px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    transition: background 0.3s;
-  }
-  
-  .custom-button:hover {
-    background-color: #7948ff;
-  }
-  
-  .custom-button[disabled] {
-    background: #999;
-    cursor: not-allowed;
-  }
-  
-  @media (max-width: 480px) {
-    .register-container {
-      width: 95%;
-    }
-  }
+	width: 90%;
+	max-width: 400px;
+	margin: 50px auto;
+	padding: 15px;
+	background: #f9f9f9;
+	border-radius: 8px;
+	box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+	text-align: center;
+	font-size: 20px;
+	color: #444;
+	margin-bottom: 15px;
+}
+
+.custom-input {
+	display: block;
+	margin-bottom: 10px;
+	font-family: Arial, sans-serif;
+}
+
+.custom-password {
+	border: 1px solid #bbb;
+	padding: 6px;
+	border-radius: 4px;
+}
+
+.custom-button {
+	width: 100%;
+	padding: 8px;
+	background-color: #0279f8;
+	color: white;
+	font-size: 14px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: background 0.3s;
+}
+
+.custom-button:hover {
+	background-color: #7948ff;
+}
+
+.custom-button[disabled] {
+	background: #999;
+	cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+	.register-container {
+		width: 95%;
+	}
+}

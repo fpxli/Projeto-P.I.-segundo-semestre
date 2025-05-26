@@ -1,9 +1,9 @@
 <nav>
 	<div class="logo">
-		<a routerLink="home">
-  			<img src="logo.png" alt="Logo da empresa" class="logo-img" />
-		</a>
-	</div>
+		<a [routerLink]="['/']">
+  <div class="logo-hover"></div>
+</a>
+</div>
 	<ul class="navbar-list">
 		<li *ngFor="let item of labelsMenu" class="navbar-item">
 			<a [routerLink]="item.link">

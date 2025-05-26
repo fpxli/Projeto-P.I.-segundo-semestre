@@ -1,19 +1,20 @@
-
 <section class="bannerLP">
-	<img src="/bannerlp.png"/>
+	<img src="/bannerlp.png" />
 </section>
 
-	<h1>POR QUÊ CONTROL?</h1>
+<h1>POR QUÊ CONTROL?</h1>
 
-	<h3>Confira os benefícios de comprar conosco:</h3>
+<h3>Confira os benefícios de comprar conosco:</h3>
 
+<div class="banner" *ngFor="let banner of banners">
+	<h3>{{ banner.titulo }}</h3>
+	<p>{{ banner.texto }}</p>
+</div>
 
-  <div class="banner" *ngFor="let banner of banners">
-    <h3>{{ banner.titulo }}</h3>
-    <p>{{ banner.texto }}</p>
-  </div>
-
-  <h2>Se interessou? </h2>
-  <h3>Faça já sua conta</h3>
-  <p>Aproveite o cupom: <b>PRIMEIRA10</b> em sua primeira compra, e ganhe 10% de desconto</p>
-  <button (click)="buttonPromo()">Crie sua conta</button>
+<h2>Se interessou?</h2>
+<h3>Faça já sua conta</h3>
+<p>
+	Aproveite o cupom: <b>PRIMEIRA10</b> em sua primeira compra, e ganhe 10% de
+	desconto
+</p>
+<button (click)="buttonPromo()">Crie sua conta</button>
