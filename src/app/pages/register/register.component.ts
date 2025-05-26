@@ -87,6 +87,8 @@ export class RegisterComponent {
 		this.errorMessage = '';
 		console.log('salvar');
 		console.log(this.user.email);
+		localStorage.setItem('userProfile', JSON.stringify(this.user));
+
 	}
 	
 }
