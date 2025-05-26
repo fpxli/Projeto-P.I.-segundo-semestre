@@ -18,6 +18,9 @@ export class HomeComponent {
   ];
   currentSlide = 0;
 
+irParaSlide(index: number) {
+  this.currentSlide = index;
+}
   categories = [ 
   { name: 'Mouses', image: 'mouse.png', route: '/produtos/mouses', sizeClass: 'tamanho-3' },  
   { name: 'PCs completos', image: 'gabinete.png', route: '/produtos/PCS', sizeClass: 'tamanho-2' },
@@ -29,6 +32,7 @@ export class HomeComponent {
   { name: 'Pagamento', image: '', route: '', sizeClass: 'tamanho-pagamento', customComponent: 'pagamento' },
   { name: 'Interesse', image: '', route: '', sizeClass: 'tamanho-newsletter', customComponent: 'interesse' },
   { name: 'Newsletter', image: '', route: '', sizeClass: 'tamanho-newsletter', customComponent: 'newsletter' },
+  { name: 'Sobre', image: '', route: '', sizeClass: 'tamanho-3', customComponent: 'sobre' },  
 ];
   beneficios = [
   { titulo: 'FRETE GRÁTIS', texto: 'Frete grátis em compras acima de R$250,00' },

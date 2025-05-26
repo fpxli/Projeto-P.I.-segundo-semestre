@@ -1,12 +1,24 @@
 <div class="homepage">
   <!-- Carrossel -->
   <div class="carrossel">
-    <div class="carrossel-slide" *ngFor="let image of carrosselImagens; let i = index" [class.active]="i === currentSlide">
+    <div
+      class="carrossel-slide"
+      *ngFor="let image of carrosselImagens; let i = index"
+      [class.active]="i === currentSlide"
+    >
       <img [src]="image" alt="Banner {{ i + 1 }}" />
     </div>
-    <button class="prev" (click)="prevSlide()">&#10094;</button>
-    <button class="next" (click)="nextSlide()">&#10095;</button>
-  </div>  
+  </div>
+
+  <div class="carrossel-indicadores">
+    <span
+      *ngFor="let image of carrosselImagens; let i = index"
+      class="indicador"
+      [class.ativo]="i === currentSlide"
+      (click)="irParaSlide(i)"
+    ></span>
+  </div>
+
 
   <!-- Faixa de benefícios -->
   <div class="benefits-section"> 
@@ -65,8 +77,8 @@
           <h3>Formas de pagamento</h3>
           <div class="pagamentos-icons">
             <img src="Visa.png" alt="Visa" />
-            <img src="mastercard.png" alt="Mastercard" />
             <img src="mercadopago.png" alt="MercadoPago">
+            <img src="mastercard.png" alt="Mastercard" />
             <img src="boleto.png" alt="boleto">
             <img src="pix.png" alt="Pix" />
           </div>
@@ -77,6 +89,17 @@
         <img [src]="category.image" [alt]="category.name" />
         <div class="label">{{ category.name }}</div>
       </ng-container>
+
+      <ng-container *ngSwitchCase="'sobre'">
+  <div class="sobre-bloco">
+    <h3>CONHEÇA MAIS SOBRE NÓS</h3>
+    <p>
+      Somos uma loja dedicada à venda de periféricos e hardware com foco em qualidade,
+      performance e satisfação dos nossos clientes. Explore nossos produtos e encontre o que há de melhor para seu setup!
+    </p>
+    <button type="submit" [routerLink]="['/sobre']">Conhecer</button>
+  </div>
+</ng-container>
 
     </ng-container>
   </div>
