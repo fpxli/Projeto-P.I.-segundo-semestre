@@ -182,6 +182,13 @@ h1 {
   line-height: 1.15;
 }
 
+.benefit-icon {
+  font-size: 1.5rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+
 .saiba-mais {
   font-size: 1.1rem;
   color: #007bff;
@@ -394,9 +401,11 @@ h1 {
   color: #007bff;
 }
 .sobre-bloco p {
+  margin-top: 5px;
+  margin-bottom: 5px;
   font-size: 1rem;
   line-height: 1.4;
-
+  font-weight: 600;
 }
 
 .sobre-bloco button {

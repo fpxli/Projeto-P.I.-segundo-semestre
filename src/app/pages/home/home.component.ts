@@ -13,8 +13,8 @@ import { FormsModule } from '@angular/forms';
 export class HomeComponent {
   carrosselImagens = [
     'banner1.png',
-    'banner2.jpg',
-    'banner3.jpg',
+    'banner2.png',
+    'banner3.png',
   ];
   currentSlide = 0;
 
@@ -40,6 +40,12 @@ irParaSlide(index: number) {
   { titulo: 'GARANTIA ESTENDIDA', texto: 'Todos nossos produtos possuem 2 anos de garantia.' },
   { titulo: 'PEDIDOS RASTREÁVEIS', texto: 'Você poderá rastrear seu pedido com atualização de informação em tempo real.' }
 ];
+iconMap: Record<string, string> = {
+  'FRETE GRÁTIS': 'fas fa-truck',
+  'SUPORTE 24H': 'fas fa-headset',
+  'GARANTIA ESTENDIDA': 'fas fa-shield-alt',
+  'PEDIDOS RASTREÁVEIS': 'fas fa-box'
+};
 
 iconsPagamentos = [
   { nome: 'Visa', src: 'assets/img/visa.png' },

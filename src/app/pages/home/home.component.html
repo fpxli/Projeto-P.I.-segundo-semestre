@@ -31,6 +31,7 @@
       </div>
       <div class="benefits-list">
         <div class="benefit" *ngFor="let item of beneficios">
+           <i [class]="iconMap[item.titulo]" class="benefit-icon"></i>
           <h4>{{ item.titulo }}</h4>
           <p>{{ item.texto }}</p>
         </div>
@@ -95,7 +96,7 @@
     <h3>CONHEÇA MAIS SOBRE NÓS</h3>
     <p>
       Somos uma loja dedicada à venda de periféricos e hardware com foco em qualidade,
-      performance e satisfação dos nossos clientes. Explore nossos produtos e encontre o que há de melhor para seu setup!
+      performance e satisfação dos nossos clientes. Quer conhecer mais?
     </p>
     <button type="submit" [routerLink]="['/sobre']">Conhecer</button>
   </div>
