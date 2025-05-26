@@ -3,7 +3,7 @@
   <div class="perfil-box">
     <img id="fotoPerfil" class="foto-perfil" alt="Foto do Perfil" />
     <input type="file" id="inputFoto" (change)="trocarFoto($event)" hidden />
-    <button (click)="document.getElementById('inputFoto')?.click()">Editar foto de perfil</button>
+    <button (click)="abrirInputFoto()">Editar foto de perfil</button>
 
     <div class="dados">
       <p><strong>Nome:</strong> {{ user.name }}</p>
@@ -20,3 +20,4 @@
     </div>
   </div>
 </div>
+
