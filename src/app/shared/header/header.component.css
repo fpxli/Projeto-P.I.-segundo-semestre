@@ -57,23 +57,31 @@ nav ul li a i {
 	top: 0;
 	left: 50px;
 	z-index: 1000;
-	background-color: none;
 	padding: 10px 16px;
 	display: flex;
 	align-items: center;
 	border-bottom-right-radius: 8px;
 }
 
-/* Imagem da logo */
-.logo-img {
+
+.logo-hover {
+	width: 150px;
 	height: 40px;
-	width: auto;
-	object-fit: contain;
+	background-image: url('/logo.png'); 
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+	transition: background-image 0.3s ease;
+	cursor: pointer;
 }
 
 
+.logo-hover:hover {
+	background-image: url('/logo2.png'); 
+}
+
 header img {
-	width: 150px; /* Define a largura da logo */
+	width: 150px; 
 	height: auto;
 	display: block;
 	margin: 0 auto;
