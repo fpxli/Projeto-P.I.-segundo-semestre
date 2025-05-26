@@ -4,6 +4,7 @@ export interface IUserLogin {
 }
 
 export interface IUserRegister extends IUserLogin {
+	id?: number | string;
 	name: string;
 	lastName: string;
 	cpf: string;
