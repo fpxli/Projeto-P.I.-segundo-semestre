@@ -30,7 +30,9 @@
 				<div><span class="label">Estoque:</span> {{ produto.estoque }}</div>
 			</div>
 
-			<button class="btn-compra">Comprar agora</button>
+			<button class="btn-compra" (click)="adicionarCarrinho(produto.id!)">
+				Comprar agora
+			</button>
 		</div>
 	</div>
 </div>
