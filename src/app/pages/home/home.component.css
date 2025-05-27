@@ -1,5 +1,5 @@
 .homepage {
-	font-family: "Segoe UI", sans-serif;
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 	padding: 0;
 	margin: 0;
 }
@@ -97,11 +97,6 @@ h1 {
 	filter: brightness(0.85);
 }
 
-.categorias.sem-hover:hover {
-	transform: none;
-	box-shadow: 0 3px 5px rgba(0, 0, 0, 0.08);
-}
-
 .categorias img {
 	width: 100%;
 	height: 100%;
@@ -146,7 +141,7 @@ h1 {
 	background: rgba(0, 0, 0, 0.5);
 	color: white;
 	padding: 5px 10px;
-	border-radius: 5px;
+	border-radius: 20px;
 	font-weight: bold;
 }
 
@@ -340,7 +335,6 @@ h1 {
 	min-width: 600px;
 	background-color: #fff;
 	border-radius: 16px;
-	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
 	display: flex;
 	flex-direction: column;
 	justify-content: space-between;
@@ -352,7 +346,7 @@ h1 {
 .pagamentos-bloco h3 {
 	letter-spacing: 2px;
 	font-size: 1.3rem;
-	margin: 4px 0 16px 0;
+	margin: 4px 0 20px 0;
 	font-weight: 600;
 	color: #333;
 }
@@ -377,6 +371,7 @@ h1 {
 	filter: grayscale(100%);
 }
 
+/*Sobre*/
 .sobre-bloco {
 	background-color: #ffffff;
 	padding: 10px;

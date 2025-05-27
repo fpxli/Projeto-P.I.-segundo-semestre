@@ -1,5 +1,10 @@
-<div class="register-container">
-	<H2>Cadastro</H2>
+
+<div
+  class="background"
+  [style.background-image]="backgroundImageUrl"
+> 
+  <div class="register-container">
+    <h2>CADASTRO</h2>
 	<app-input label="Nome" placeholder="Digite seu nome" [(ngModel)]="user.name">
 	</app-input>
 	<app-input
@@ -49,6 +54,12 @@
 	>
 	</app-input>
 
+	<div class="register-redirect">
+  		<p>Já possui uma conta? 
+    	<a routerLink="/login" class="register-link">Faça o login</a>
+  		</p>
+	</div>
+
 	<app-button
 		label="Cadastrar"
 		btnClass="btn-primary"
@@ -57,3 +68,4 @@
 		[errorMessage]="errorMessage"
 	></app-button>
 </div>
+</div>	

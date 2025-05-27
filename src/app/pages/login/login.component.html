@@ -1,5 +1,10 @@
+
+<div
+  class="background"
+  [style.background-image]="backgroundImageUrl"
+> 
 <div class="login-container">
-	<H2>Login</H2>
+	<H2>LOGIN</H2>
 	<app-input
 		label="E-mail"
 		placeholder="Digite seu E-mail"
@@ -20,10 +25,17 @@
 	>
 	</app-input>
 
+	<div class="register-redirect">
+  		<p>Não tem uma conta? 
+    	<a routerLink="/cadastro" class="register-link"> Cadastre-se aqui</a>
+  		</p>
+	</div>
+
 	<app-button
 		label="Login"
 		btnClass="btn-primary"
 		[disabled]="loginIsDisabled"
 		(clicked)="salvar()"
 	></app-button>
+</div>
 </div>
