@@ -33,6 +33,8 @@ export class RegisterProductComponent {
 					this.produto.preco = produto.preco;
 					this.produto.categoria = produto.categoria;
 					this.produto.estoque = produto.estoque;
+					this.produto.imagem = produto.imagem;
+					this.produto.imagemBase64 = produto.imagemBase64;
 				}
 			});
 		}

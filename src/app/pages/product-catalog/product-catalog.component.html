@@ -1,33 +1,44 @@
-<!-- Campo de busca -->
 <div class="search-container">
-	<input
-		type="text"
-		placeholder="Buscar produto..."
-		[(ngModel)]="filtro"
-		class="search-input"
-	/>
+	<div class="search-input-wrapper">
+		<i class="fas fa-search search-icon"></i>
+		<input
+			type="text"
+			placeholder="Buscar produto..."
+			[(ngModel)]="filtro"
+			class="search-input"
+		/>
+	</div>
 </div>
 
 <!-- Filtros adicionais -->
 <div class="filters-container">
-	<input
-		type="number"
-		[(ngModel)]="minPreco"
-		placeholder="Preço mínimo"
-		class="filter-input"
-	/>
+	<div class="filter-wrapper">
+		<i class="fas fa-dollar-sign"></i>
+		<input
+			type="number"
+			[(ngModel)]="minPreco"
+			placeholder="Preço mínimo"
+			class="filter-input"
+		/>
+	</div>
 
-	<input
-		type="number"
-		[(ngModel)]="maxPreco"
-		placeholder="Preço máximo"
-		class="filter-input"
-	/>
+	<div class="filter-wrapper">
+		<i class="fas fa-dollar-sign"></i>
+		<input
+			type="number"
+			[(ngModel)]="maxPreco"
+			placeholder="Preço máximo"
+			class="filter-input"
+		/>
+	</div>
 
-	<select [(ngModel)]="categoriaSelecionada" class="filter-select">
-		<option value="">Todas as categorias</option>
-		<option *ngFor="let cat of categorias" [value]="cat">{{ cat }}</option>
-	</select>
+	<div class="filter-wrapper">
+		<i class="fas fa-list"></i>
+		<select [(ngModel)]="categoriaSelecionada" class="filter-select">
+			<option value="">Todas as categorias</option>
+			<option *ngFor="let cat of categorias" [value]="cat">{{ cat }}</option>
+		</select>
+	</div>
 </div>
 
 <!-- Catálogo de produtos ou mensagem alternativa -->
@@ -47,7 +58,7 @@
 				<p class="card-price">R$ {{ produto.preco | number : "1.2-2" }}</p>
 			</div>
 			<div class="card-actions">
-        <button class="btn-primary" (click)="adicionarCarrinho(produto.id!)">
+				<button class="btn-primary" (click)="adicionarCarrinho(produto.id!)">
 					Comprar
 				</button>
 				<button class="btn-secondary" (click)="verDetalhes(produto.id!)">

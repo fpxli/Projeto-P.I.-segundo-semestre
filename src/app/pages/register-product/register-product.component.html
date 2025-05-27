@@ -1,5 +1,5 @@
 <div class="content-container">
-	<h1>{{ titulo }}</h1>
+	<h3>{{ titulo }}</h3>
 
 	<form>
 		<label for="input-id">ID</label><br />
@@ -70,6 +70,16 @@
 			(change)="onFileSelected($event)"
 			accept="image/*"
 		/><br /><br />
+
+		<!-- IMAGEM ATUAL DO PRODUTO -->
+		<div class="imagem-preview" *ngIf="produto.imagemBase64 || produto.imagem">
+			<p>Imagem atual:</p>
+			<img
+				[src]="produto.imagemBase64 || produto.imagem"
+				alt="Imagem do produto"
+				class="imagem-produto"
+			/>
+		</div>
 
 		<!-- Exibição de erros -->
 		<div *ngIf="erros.length > 0" class="mensagens-erro">
