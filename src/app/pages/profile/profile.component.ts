@@ -1,66 +1,97 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { IUserRegister } from '../../shared/interfaces';
+import { UserService } from '../../core/profile';
+import { Router } from '@angular/router';
 
 @Component({
-  standalone: true,
-  selector: 'app-profile',
-  imports: [CommonModule, FormsModule],
-  templateUrl: './profile.component.html',
+	standalone: true,
+	selector: 'app-profile',
+	imports: [CommonModule, FormsModule],
+	templateUrl: './profile.component.html',
+	styleUrls: ['./profile.component.css'],
 })
 export class ProfileComponent implements OnInit {
-  user: any = {};
-  mostrarSenha = false;
-  novaSenha = '';
+	user: IUserRegister = {
+		name: '',
+		lastName: '',
+		email: '',
+		cpf: '',
+		password: '',
+		passwordRetry: '',
+	};
+	mostrarSenha = false;
+	novaSenha = '';
+	fotoBase64 = '';
 
-  ngOnInit(): void {
-    const dados = localStorage.getItem('userProfile');
-    if (dados) {
-      this.user = JSON.parse(dados);
-    }
+	constructor(private profileService: UserService, private router: Router) {}
 
-    const foto = localStorage.getItem('fotoPerfil');
-    if (foto) {
-      const img = document.getElementById('fotoPerfil') as HTMLImageElement;
-      if (img) {
-        img.src = foto;
-      }
-    }
-  }
+	ngOnInit(): void {
+		const emailLogado = this.profileService.usuarioLogadoEmail;
+		if (!emailLogado) {
+			alert('Usuário não logado.');
+			this.router.navigate(['/login']);
+			return;
+		}
 
-  mostrarCampoSenha(): void {
-    this.mostrarSenha = true;
-  }
+		this.profileService.listar().subscribe({
+			next: (user) => {
+				const encontrado = user.find(
+					(u) => u.email.toLowerCase() === emailLogado.toLowerCase()
+				);
+				if (encontrado) {
+					this.user = { ...encontrado, passwordRetry: encontrado.password };
+				}
+			},
+			error: () => alert('Erro ao carregar os dados do perfil.'),
+		});
+	}
 
-  salvarSenha(): void {
-    this.user.password = this.novaSenha;
-    localStorage.setItem('userProfile', JSON.stringify(this.user));
-    alert('Senha alterada com sucesso!');
-    this.mostrarSenha = false;
-    this.novaSenha = '';
-  }
+	mostrarCampoSenha(): void {
+		this.mostrarSenha = true;
+	}
 
-  trocarFoto(event: Event): void {
-    const input = event.target as HTMLInputElement;
-    if (input.files && input.files[0]) {
-      const reader = new FileReader();
-      reader.onload = () => {
-        const base64 = reader.result as string;
-        localStorage.setItem('fotoPerfil', base64);
-        const img = document.getElementById('fotoPerfil') as HTMLImageElement;
-        if (img) {
-          img.src = base64;
-        }
-      };
-      reader.readAsDataURL(input.files[0]);
-    }
-  }
+	salvarSenha(): void {
+		if (this.novaSenha.trim().length < 6) {
+			alert('A senha deve conter pelo menos 6 caracteres.');
+			return;
+		}
 
-  abrirInputFoto(): void {
-    const input = document.getElementById('inputFoto') as HTMLInputElement;
-    if (input) {
-      input.click();
-    }
-  }
+		this.user.password = this.novaSenha;
+		this.user.passwordRetry = this.novaSenha;
+
+		this.profileService.editar(this.user).subscribe({
+			next: () => {
+				alert('Senha alterada com sucesso!');
+				this.mostrarSenha = false;
+				this.novaSenha = '';
+			},
+			error: () => {
+				alert('Erro ao atualizar a senha.');
+			},
+		});
+	}
+
+	trocarFoto(event: Event): void {
+		const input = event.target as HTMLInputElement;
+		if (input.files && input.files[0]) {
+			const reader = new FileReader();
+			reader.onload = () => {
+				this.fotoBase64 = reader.result as string;
+				const img = document.getElementById('fotoPerfil') as HTMLImageElement;
+				if (img) {
+					img.src = this.fotoBase64;
+				}
+			};
+			reader.readAsDataURL(input.files[0]);
+		}
+	}
+
+	abrirInputFoto(): void {
+		const input = document.getElementById('inputFoto') as HTMLInputElement;
+		if (input) {
+			input.click();
+		}
+	}
 }
-
