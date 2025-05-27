@@ -8,6 +8,7 @@ import { IUserRegister } from '../shared/interfaces';
 })
 export class UserService {
 	private readonly API = 'http://localhost:3000/profiles';
+	public usuarioLogadoEmail: string = '';
 
 	constructor(private http: HttpClient) {}
 

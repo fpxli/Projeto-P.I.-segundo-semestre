@@ -70,12 +70,14 @@ export class LoginComponent {
 					this.user.password === '123'
 				) {
 					console.log('Login admin bem-sucedido');
+					this.profileService.usuarioLogadoEmail = this.user.email;
 					this.router.navigate(['/listagem']);
 					return;
 				}
 
 				if (validUsers) {
 					console.log('Login bem-sucedido');
+					this.profileService.usuarioLogadoEmail = this.user.email;
 					this.router.navigate(['/catalogo']);
 				} else {
 					alert('E-mail ou senha incorretos!');
