@@ -1,1 +1,50 @@
-<p>profile works!</p>
+<div class="background">
+	<div class="container">
+		<h2>Meu Perfil</h2>
+
+		<div class="perfil-box">
+			<div *ngIf="!user.foto" class="foto-perfil texto-sem-foto">Sem foto</div>
+			<img
+				*ngIf="user.foto"
+				[src]="user.foto"
+				class="foto-perfil"
+				alt="Foto de Perfil"
+			/>
+
+			<input type="file" id="inputFoto" (change)="trocarFoto($event)" hidden />
+			<button class="custom-button" (click)="abrirInputFoto()">
+				Editar foto de perfil
+			</button>
+		</div>
+
+		<form class="form">
+			<div class="input-group">
+				<div>
+					<label>Nome*</label>
+					<input type="text" [value]="user.name" readonly />
+				</div>
+				<div>
+					<label>Sobrenome*</label>
+					<input type="text" [value]="user.lastName" readonly />
+				</div>
+			</div>
+
+			<div class="input-full">
+				<label>CPF*</label>
+				<input type="text" [value]="user.cpf" readonly />
+			</div>
+
+			<div *ngIf="mostrarSenha" class="senha-group">
+				<label>Nova senha:</label>
+				<input type="password" [(ngModel)]="novaSenha" />
+				<button type="button" class="custom-button" (click)="salvarSenha()">
+					Salvar
+				</button>
+			</div>
+
+			<button type="button" class="custom-button" (click)="mostrarCampoSenha()">
+				Alterar senha
+			</button>
+		</form>
+	</div>
+</div>

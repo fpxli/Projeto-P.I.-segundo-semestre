@@ -1,59 +1,71 @@
-<div class="register-container">
-	<H2>Cadastro</H2>
-<app-input label="Nome" placeholder="Digite seu nome" [(ngModel)]="user.name">
-</app-input>
-<app-input
-	label="Sobrenome"
-	placeholder="Digite seu sobrenome"
-	[(ngModel)]="user.lastName"
->
-</app-input>
 
-<app-input
-	label="E-mail"
-	placeholder="Digite seu E-mail"
-	[(ngModel)]="user.email"
-	(ngModelChange)="onEmailChange($event)"
-	[errorMessage]="emailError"
->
-</app-input>
+<div
+  class="background"
+  [style.background-image]="backgroundImageUrl"
+> 
+  <div class="register-container">
+    <h2>CADASTRO</h2>
+	<app-input label="Nome" placeholder="Digite seu nome" [(ngModel)]="user.name">
+	</app-input>
+	<app-input
+		label="Sobrenome"
+		placeholder="Digite seu sobrenome"
+		[(ngModel)]="user.lastName"
+	>
+	</app-input>
 
-<app-input
-	label="CPF"
-	placeholder="Digite seu CPF"
-	[(ngModel)]="user.cpf"
-	[errorMessage]="cpfError"
-	(ngModelChange)="onCpfChange($event)"
->
-</app-input>
+	<app-input
+		label="E-mail"
+		placeholder="Digite seu E-mail"
+		[(ngModel)]="user.email"
+		(ngModelChange)="onEmailChange($event)"
+		[errorMessage]="emailError"
+	>
+	</app-input>
 
-<app-input
-	label="Senha"
-	type="password"
-	placeholder="Digite sua senha"
-	inputClass="custom-password"
-	[(ngModel)]="user.password"
-	[disabled]="passwordIsDisabled"
->
-</app-input>
+	<app-input
+		label="CPF"
+		placeholder="Digite seu CPF"
+		[(ngModel)]="user.cpf"
+		[errorMessage]="cpfError"
+		(ngModelChange)="onCpfChange($event)"
+	>
+	</app-input>
 
-<app-input
-	label="Senha novamente"
-	type="password"
-	placeholder="Digite sua senha novamente"
-	inputClass="custom-password"
-	[(ngModel)]="user.passwordRetry"
-	[disabled]="passwordIsDisabled"
-	(ngModelChange)="onPasswordRetryChange($event)"
-	[errorMessage]="passwordRepeatError"
->
-</app-input>
+	<app-input
+		label="Senha"
+		type="password"
+		placeholder="Digite sua senha"
+		inputClass="custom-password"
+		[(ngModel)]="user.password"
+		[disabled]="passwordIsDisabled"
+	>
+	</app-input>
 
-<app-button
-	label="Cadastrar"
-	btnClass="btn-primary"
-	[disabled]="loginIsDisabled"
-	(clicked)="cadastrar()"
-	[errorMessage]="errorMessage"
-></app-button>
+	<app-input
+		label="Senha novamente"
+		type="password"
+		placeholder="Digite sua senha novamente"
+		inputClass="custom-password"
+		[(ngModel)]="user.passwordRetry"
+		[disabled]="passwordIsDisabled"
+		(ngModelChange)="onPasswordRetryChange($event)"
+		[errorMessage]="passwordRepeatError"
+	>
+	</app-input>
+
+	<div class="register-redirect">
+  		<p>Já possui uma conta? 
+    	<a routerLink="/login" class="register-link">Faça o login</a>
+  		</p>
+	</div>
+
+	<app-button
+		label="Cadastrar"
+		btnClass="btn-primary"
+		[disabled]="loginIsDisabled"
+		(clicked)="cadastrar($event)"
+		[errorMessage]="errorMessage"
+	></app-button>
 </div>
+</div>	

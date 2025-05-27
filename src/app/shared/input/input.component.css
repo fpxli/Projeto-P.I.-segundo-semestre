@@ -2,7 +2,7 @@ input {
 	padding: 8px;
 	font-size: 16px;
 	border: 1px solid #ccc;
-	border-radius: 5px;
+	border-radius: 15px;
 	outline: none;
 	width: 100%;
 	margin-bottom: 15px;
@@ -18,7 +18,7 @@ input {
 }
 
 input:focus {
-	border-color: blue;
+	border-color: #007bff;
 }
 
 .error-message {

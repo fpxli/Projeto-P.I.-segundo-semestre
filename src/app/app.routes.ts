@@ -26,4 +26,5 @@ export const routes: Routes = [
 	{ path: 'alterar-produto/:id', component: RegisterProductComponent },
 	{ path: 'catalogo', component: ProductCatalogComponent },
 	{ path: 'produto/:id', component: ProductDetailComponent },
-	];
+	
+];
