@@ -44,3 +44,14 @@ input[type="password"] {
   border: 1px solid #ccc;
   border-radius: 5px;
 }
+
+/* Novo fundo */
+.background {
+  background: linear-gradient(to right, #e0eafc, #cfdef3);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

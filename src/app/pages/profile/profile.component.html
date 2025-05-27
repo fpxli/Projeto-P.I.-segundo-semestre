@@ -1,23 +1,24 @@
-<div class="container">
-  <h2>Perfil do Usuário</h2>
-  <div class="perfil-box">
-    <img id="fotoPerfil" class="foto-perfil" alt="Foto do Perfil" />
-    <input type="file" id="inputFoto" (change)="trocarFoto($event)" hidden />
-    <button (click)="abrirInputFoto()">Editar foto de perfil</button>
+<div class="background">
+  <div class="container">
+    <h2>Perfil do Usuário</h2>
+    <div class="perfil-box">
+      <img id="fotoPerfil" class="foto-perfil" alt="Foto do Perfil" />
+      <input type="file" id="inputFoto" (change)="trocarFoto($event)" hidden />
+      <button (click)="abrirInputFoto()">Editar foto de perfil</button>
 
-    <div class="dados">
-      <p><strong>Nome:</strong> {{ user.name }}</p>
-      <p><strong>Sobrenome:</strong> {{ user.lastName }}</p>
-      <p><strong>CPF:</strong> {{ user.cpf }}</p>
-    </div>
+      <div class="dados">
+        <p><strong>Nome:</strong> {{ user.name }}</p>
+        <p><strong>Sobrenome:</strong> {{ user.lastName }}</p>
+        <p><strong>CPF:</strong> {{ user.cpf }}</p>
+      </div>
 
-    <button (click)="mostrarCampoSenha()">Alterar Senha</button>
+      <button (click)="mostrarCampoSenha()">Alterar Senha</button>
 
-    <div *ngIf="mostrarSenha" style="margin-top: 10px;">
-      <label>Nova Senha:</label>
-      <input type="password" [(ngModel)]="novaSenha" />
-      <button (click)="salvarSenha()">Salvar</button>
+      <div *ngIf="mostrarSenha" style="margin-top: 10px;">
+        <label>Nova Senha:</label>
+        <input type="password" [(ngModel)]="novaSenha" />
+        <button (click)="salvarSenha()">Salvar</button>
+      </div>
     </div>
   </div>
 </div>
-
