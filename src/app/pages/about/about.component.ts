@@ -9,5 +9,7 @@ import { ButtonComponent } from '../../shared/button/button.component';
   styleUrl: './about.component.css'
 })
 export class AboutComponent {
-
+	goToContato(): void {
+		window.location.href = '/contato';
+	}
 }
