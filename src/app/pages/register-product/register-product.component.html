@@ -1,32 +1,95 @@
 <div class="content-container">
-    <h1>{{ titulo }}</h1>
-    <form>
-        <label for="input-id">ID</label><br>
-        <input class="input-simples" id="input-id" name="input-id" placeholder="Digite o ID" type="text"
-            [(ngModel)]="produto.id" />
+	<h3>{{ titulo }}</h3>
 
-        <label for="input-nome">Nome</label><br>
-        <input class="input-simples" id="input-nome" name="input-nome" placeholder="Digite o nome" type="text"
-            [(ngModel)]="produto.nome" />
+	<form>
+		<label for="input-id">ID</label><br />
+		<input
+			class="input-simples"
+			id="input-id"
+			name="id"
+			placeholder="Digite o ID"
+			type="text"
+			[(ngModel)]="produto.id"
+		/><br />
 
-        <label for="input-descricao">Descrição</label><br>
-        <input class="input-simples" id="input-descricao" name="input-descricao" placeholder="Digite a descrição"
-            type="text" [(ngModel)]="produto.descricao" />
+		<label for="input-nome">Nome</label><br />
+		<input
+			class="input-simples"
+			id="input-nome"
+			name="nome"
+			placeholder="Digite o nome"
+			type="text"
+			[(ngModel)]="produto.nome"
+		/><br />
 
-        <label for="input-preco">Preço</label><br>
-        <input class="input-simples" id="input-preco" name="input-preco" placeholder="Digite o preço" type="number"
-            step="0.01" [(ngModel)]="produto.preco" />
+		<label for="input-descricao">Descrição</label><br />
+		<input
+			class="input-simples"
+			id="input-descricao"
+			name="descricao"
+			placeholder="Digite a descrição"
+			type="text"
+			[(ngModel)]="produto.descricao"
+		/><br />
 
-        <label for="input-categoria">Categoria</label><br>
-        <input class="input-simples" id="input-categoria" name="input-categoria" placeholder="Digite a categoria"
-            type="text" [(ngModel)]="produto.categoria" />
+		<label for="input-preco">Preço</label><br />
+		<input
+			class="input-simples"
+			id="input-preco"
+			name="preco"
+			placeholder="Digite o preço"
+			type="number"
+			step="0.01"
+			[(ngModel)]="produto.preco"
+		/><br />
 
-        <label for="input-estoque">Estoque</label><br>
-        <input class="input-simples" id="input-estoque" name="input-estoque"
-            placeholder="Digite a quantidade em estoque" type="number" [(ngModel)]="produto.estoque" />
+		<label for="input-categoria">Categoria</label><br />
+		<input
+			class="input-simples"
+			id="input-categoria"
+			name="categoria"
+			placeholder="Digite a categoria"
+			type="text"
+			[(ngModel)]="produto.categoria"
+		/><br />
 
-        <button class="input-submeter" type="button" (click)="submeter()">
-            Cadastrar
-        </button>
-    </form>
+		<label for="input-estoque">Estoque</label><br />
+		<input
+			class="input-simples"
+			id="input-estoque"
+			name="estoque"
+			placeholder="Digite a quantidade em estoque"
+			type="number"
+			[(ngModel)]="produto.estoque"
+		/><br />
+
+		<label for="input-imagem">Imagem do Produto</label><br />
+		<input
+			type="file"
+			id="input-imagem"
+			(change)="onFileSelected($event)"
+			accept="image/*"
+		/><br /><br />
+
+		<!-- IMAGEM ATUAL DO PRODUTO -->
+		<div class="imagem-preview" *ngIf="produto.imagemBase64 || produto.imagem">
+			<p>Imagem atual:</p>
+			<img
+				[src]="produto.imagemBase64 || produto.imagem"
+				alt="Imagem do produto"
+				class="imagem-produto"
+			/>
+		</div>
+
+		<!-- Exibição de erros -->
+		<div *ngIf="erros.length > 0" class="mensagens-erro">
+			<ul>
+				<li *ngFor="let erro of erros">{{ erro }}</li>
+			</ul>
+		</div>
+
+		<button class="input-submeter" type="button" (click)="submeter()">
+			Cadastrar
+		</button>
+	</form>
 </div>

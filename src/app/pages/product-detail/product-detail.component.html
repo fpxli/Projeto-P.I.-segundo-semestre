@@ -9,10 +9,10 @@
 	<div class="produto-body">
 		<!-- CSS DA IMAGEM JA TA FEITO -->
 		<div class="produto-imagem">
-			<!-- ADICIONAR IMAGEM NO JSON DEPOIS -->
 			<img
-				src="https://via.placeholder.com/400x300?text=Imagem+do+Produto"
-				alt="{{ produto.nome }}"
+				class="card-img"
+				[src]="produto.imagem || produto.imagemBase64"
+				alt="Imagem do Produto"
 			/>
 		</div>
 
@@ -30,7 +30,9 @@
 				<div><span class="label">Estoque:</span> {{ produto.estoque }}</div>
 			</div>
 
-			<button class="btn-compra">Comprar agora</button>
+			<button class="btn-compra" (click)="adicionarCarrinho(produto.id!)">
+				Comprar agora
+			</button>
 		</div>
 	</div>
 </div>

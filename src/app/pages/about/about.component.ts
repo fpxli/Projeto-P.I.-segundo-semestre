@@ -1,11 +1,12 @@
-import { Component } from '@angular/core';
+import { Component,} from '@angular/core';
 import { ButtonComponent } from '../../shared/button/button.component';
 
+
 @Component({
-	selector: 'app-about',
-	templateUrl: './about.component.html',
-	styleUrls: ['./about.component.css'],
-	imports: [ButtonComponent],
+  selector: 'app-about',
+  imports: [ButtonComponent],
+  templateUrl: './about.component.html',
+  styleUrl: './about.component.css'
 })
 export class AboutComponent {
 	goToContato(): void {

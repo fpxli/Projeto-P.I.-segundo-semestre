@@ -1,21 +1,114 @@
-
 <div class="homepage">
-  <!-- Carrossel -->
-  <div class="carrossel">
-    <div class="carrossel-slide" *ngFor="let image of carrosselImagens; let i = index" [class.active]="i === currentSlide">
-      <img [src]="image" alt="Banner {{ i + 1 }}" />
-    </div>
-    <button class="prev" (click)="prevSlide()">&#10094;</button>
-    <button class="next" (click)="nextSlide()">&#10095;</button>
-  </div>
+	<!-- Carrossel -->
+	<div class="carrossel">
+		<div
+			class="carrossel-slide"
+			*ngFor="let image of carrosselImagens; let i = index"
+			[class.active]="i === currentSlide"
+		>
+			<img [src]="image" alt="Banner {{ i + 1 }}" />
+		</div>
+	</div>
 
-      <h1>CONFIRA NOSSOS PRODUTOS</h1>
+	<div class="carrossel-indicadores">
+		<span
+			*ngFor="let image of carrosselImagens; let i = index"
+			class="indicador"
+			[class.ativo]="i === currentSlide"
+			(click)="irParaSlide(i)"
+		></span>
+	</div>
 
+	<!-- Faixa de benefícios -->
+	<div class="benefits-section">
+		<div class="benefits-container">
+			<div class="benefits-title">
+				<div class="title-content">
+					<h2>POR QUE COMPRAR NA CONTROL?</h2>
+					<a class="saiba-mais" [routerLink]="''">SAIBA MAIS ></a>
+				</div>
+			</div>
+			<div class="benefits-list">
+				<div class="benefit" *ngFor="let item of beneficios">
+					<i [class]="iconMap[item.titulo]" class="benefit-icon"></i>
+					<h4>{{ item.titulo }}</h4>
+					<p>{{ item.texto }}</p>
+				</div>
+			</div>
+		</div>
+	</div>
 
-  <!-- Categorias -->
-  <div class="categories">
-    <div class="categorias" *ngFor="let category of categories" (click)="goToCategory(category.route)">
-      <img [src]="category.image" [alt]="category.name" />
-      <div class="label">{{ category.name }}</div>
-    </div>
-  </div>
+	<h1>CONFIRA NOSSOS PRODUTOS</h1>
+
+	<div class="categories">
+		<div
+			class="categorias"
+			*ngFor="let category of categories"
+			[ngClass]="[
+				category.sizeClass,
+				category.customComponent ? 'sem-hover' : ''
+			]"
+			(click)="!category.customComponent && goToCategory(category.route)"
+		>
+			<ng-container [ngSwitch]="category.customComponent">
+				<ng-container *ngSwitchCase="'interesse'">
+					<div class="interesse">
+						<h3>SE INTERESSOU?</h3>
+						<p>Faça seu cadastro e não perca estas oportunidades</p>
+						<a [routerLink]="['/cadastro']">Cadastrar</a>
+					</div>
+				</ng-container>
+
+				<ng-container *ngSwitchCase="'newsletter'">
+					<div class="newsletter">
+						<h3>RECEBA NOVIDADES</h3>
+						<p>
+							Coloque seu email e receba novidades e ofertas especiais em sua
+							caixa de email
+						</p>
+						<form (ngSubmit)="onSubmitNewsletter()">
+							<input
+								type="email"
+								[(ngModel)]="email"
+								name="email"
+								placeholder="Digite seu e-mail"
+								required
+							/>
+							<button type="submit">Cadastrar</button>
+						</form>
+					</div>
+				</ng-container>
+
+				<ng-container *ngSwitchCase="'pagamento'">
+					<div class="pagamentos-bloco">
+						<h3>Formas de pagamento</h3>
+						<div class="pagamentos-icons">
+							<img src="Visa.png" alt="Visa" />
+							<img src="mercadopago.png" alt="MercadoPago" />
+							<img src="mastercard.png" alt="Mastercard" />
+							<img src="boleto.png" alt="boleto" />
+							<img src="pix.png" alt="Pix" />
+						</div>
+					</div>
+				</ng-container>
+
+				<ng-container *ngSwitchDefault>
+					<img [src]="category.image" [alt]="category.name" />
+					<div class="label">{{ category.name }}</div>
+				</ng-container>
+
+				<ng-container *ngSwitchCase="'sobre'">
+					<div class="sobre-bloco">
+						<h3>CONHEÇA MAIS SOBRE NÓS</h3>
+						<p>
+							Somos uma loja dedicada à venda de periféricos e hardware com foco
+							em qualidade, performance e satisfação dos nossos clientes. Quer
+							conhecer mais?
+						</p>
+						<button type="submit" [routerLink]="['/sobre']">Conhecer</button>
+					</div>
+				</ng-container>
+			</ng-container>
+		</div>
+	</div>
+</div>
