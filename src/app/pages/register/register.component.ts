@@ -5,15 +5,19 @@ import { InputComponent } from '../../shared/input/input.component';
 import { IUserRegister } from '../../shared/interfaces';
 import { ValidatorsService } from '../../service/validators.service';
 import { UserService } from '../../core/profile';
-import { Router } from '@angular/router';
+import { Router, RouterModule } from '@angular/router';
 
 @Component({
 	selector: 'app-register',
-	imports: [FormsModule, ButtonComponent, InputComponent],
+	imports: [FormsModule, ButtonComponent, InputComponent,RouterModule],
 	templateUrl: './register.component.html',
 	styleUrl: './register.component.css',
 })
 export class RegisterComponent {
+
+	
+	backgroundImageUrl = 'url("fundoregistro2.jpg")';
+
 	user: IUserRegister = {
 		name: '',
 		lastName: '',
@@ -159,3 +163,4 @@ export class RegisterComponent {
 		});
 	}
 }
+

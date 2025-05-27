@@ -8,8 +8,11 @@
 
 .about-container h1 {
 	text-align: center;
-	color: #0279f8;
+	color: #007bff;
 	margin-bottom: 2rem;
+	font-weight: 750;
+	letter-spacing: 6px;
+	font-size: 40px;
 }
 
 .about-section {
@@ -20,11 +23,14 @@
 	font-size: 24px;
 	margin-bottom: 10px;
 	color: #444;
+	font-weight: 700;
 }
 
 .about-section p {
 	font-size: 16px;
 	line-height: 1.6;
+	font-weight: 600;
+	color: #666;
 }
 
 .about-section ul {
@@ -34,6 +40,8 @@
 
 .about-section ul li {
 	margin-bottom: 8px;
+	font-weight: 600;
+	color: #666;
 }
 
 .about-button {

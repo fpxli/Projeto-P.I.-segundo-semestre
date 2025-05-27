@@ -21,10 +21,10 @@ export class HeaderComponent {
 		{ label: 'Home', link: '/home' },
 		{ label: 'Cadastro', link: '/cadastro' },
 		{ label: 'Login', link: '/login' },
-		{ label: 'Sobre', link: '/sobre' },
 		{ label: 'Perfil', link: '/perfil' },
+		{ label: 'Sobre', link: '/sobre' },
+		{ label: 'Loja', link: '/catalogo' },
 		{ label: 'Carrinho', link: '/carrinho' },
-		{ label: 'Catalogo', link: '/catalogo' },
 	];
 
 	// Icones de cada campo do labelsMenu = [
@@ -35,6 +35,6 @@ export class HeaderComponent {
 		Sobre: 'fas fa-info-circle',
 		Perfil: 'fas fa-circle-user',
 		Carrinho: 'fas fa-shopping-cart',
-		Catalogo: 'fas fa-store',
+		Loja: 'fas fa-store',
 	};
 }

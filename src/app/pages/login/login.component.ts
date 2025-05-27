@@ -10,11 +10,13 @@ import { UserService } from '../../core/profile';
 @Component({
 	selector: 'app-login',
 	standalone: true,
-	imports: [FormsModule, ButtonComponent, InputComponent, RouterModule],
+	imports: [FormsModule, ButtonComponent, InputComponent, RouterModule,],
 	templateUrl: './login.component.html',
 	styleUrls: ['./login.component.css'],
 })
 export class LoginComponent {
+	backgroundImageUrl = 'url("fundoregistro3.jpg")';
+
 	user: IUserLogin = {
 		email: '',
 		password: '',
