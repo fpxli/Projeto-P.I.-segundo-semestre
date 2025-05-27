@@ -1,8 +1,9 @@
 .container {
-  max-width: 500px;
+  width: 100%;
+  max-width: 700px; /* Aumentamos para deixar o card mais largo */
   margin: 40px auto;
   background: #fff;
-  padding: 20px;
+  padding: 20px 30px;
   border-radius: 10px;
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
@@ -28,6 +29,7 @@
   margin-bottom: 20px;
 }
 
+/* Botões */
 button {
   padding: 10px 15px;
   background: #1976d2;
@@ -38,6 +40,7 @@ button {
   margin: 5px 0;
 }
 
+/* Campo de senha */
 input[type="password"] {
   padding: 8px;
   margin-right: 10px;
@@ -45,7 +48,7 @@ input[type="password"] {
   border-radius: 5px;
 }
 
-/* Novo fundo */
+/* Fundo com gradiente */
 .background {
   background: linear-gradient(to right, #e0eafc, #cfdef3);
   background-size: cover;
