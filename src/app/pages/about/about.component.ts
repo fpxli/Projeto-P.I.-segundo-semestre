@@ -1,12 +1,14 @@
 import { Component } from '@angular/core';
+import { ButtonComponent } from '../../shared/button/button.component';
 
 @Component({
-  selector: 'app-about',
-  templateUrl: './about.component.html',
-  styleUrls: ['./about.component.css']
+	selector: 'app-about',
+	templateUrl: './about.component.html',
+	styleUrls: ['./about.component.css'],
+	imports: [ButtonComponent],
 })
 export class AboutComponent {
-  goToContato(): void {
-    window.location.href = '/contato'; // ou use Angular Router se preferir
-  }
+	goToContato(): void {
+		window.location.href = '/contato';
+	}
 }
