@@ -1,0 +1,393 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Monitor 27' 4K",
+      "descricao": "Monitor 4K de 27 polegadas com alta taxa de atualização.",
+      "preco": 1799.99,
+      "categoria": "Monitor",
+      "estoque": 15,
+      "imagem": "/assets/imagemProdutos/monitor-lg-ultrafine-smart-4k-27-uhd-ips-hdr10-dci-p3-90-dynamic-action-sync-27us500-w-_1742911145_g.webp"
+    },
+    {
+      "id": "2",
+      "nome": "Monitor Gamer Curvo 32'",
+      "descricao": "Monitor curvo de 32' com 165Hz e 1ms de tempo de resposta.",
+      "preco": 2099.99,
+      "categoria": "Monitor",
+      "estoque": 15,
+      "imagem": "/assets/imagemProdutos/monitor-gamer-lg-ultragear-lg-34-curvo-led-wqhd-ultrawide-160hz-1ms-displayport-e-hdmi-amd-freesync-premium-hdr10-99-srgb-34gp63a-b_1717591886_g.webp"
+    },
+    {
+      "id": "3",
+      "nome": "Monitor LG Ultrawide 29'",
+      "descricao": "Tela ultrawide para produtividade e imersão em jogos.",
+      "preco": 1399.99,
+      "categoria": "Monitor",
+      "estoque": 20,
+      "imagem": "/assets/imagemProdutos/619j+vNl2mL._AC_SX679_.jpg"
+    },
+    {
+      "id": "4",
+      "nome": "Monitor ASUS TUF 24'",
+      "descricao": "Monitor Full HD com FreeSync Premium e taxa de 165Hz.",
+      "preco": 1099.99,
+      "categoria": "Monitor",
+      "estoque": 17,
+      "imagem": "/assets/imagemProdutos/monitor-gamer-asus-tuf-vg249q3a-24-full-hd-180hz-1ms-ips-displayport-e-hdmi-freesync-99-srgb-90lm09b0-b021b0_1726065534_g.webp"
+    },
+    {
+      "id": "5",
+      "nome": "Monitor Dell P2419H 24'",
+      "descricao": "Monitor ideal para trabalho com ajuste de altura e rotação.",
+      "preco": 999.99,
+      "categoria": "Monitor",
+      "estoque": 10,
+      "imagem": "/assets/imagemProdutos/71FpkW68J+L._AC_SX679_.jpg"
+    },
+    {
+      "id": "6",
+      "nome": "Placa de Vídeo NVIDIA RTX 3080",
+      "descricao": "Placa de vídeo potente para jogos e edição de vídeos em 4K.",
+      "preco": 4899.99,
+      "categoria": "Placa de Vídeo",
+      "estoque": 17,
+      "imagem": "/assets/imagemProdutos/Placa-de-V-deo-Galax-NVIDIA-GeForce-RTX-3060-12GB-GDDR6-LHR-1-Click-OC-15GBps-Ray-Tracing-DLSS-36NOL7MD1VOC_1747232698.webp"
+    },
+    {
+      "id": "7",
+      "nome": "Placa de Vídeo AMD RX 6800 XT",
+      "descricao": "Alto desempenho com 16GB GDDR6 e Ray Tracing.",
+      "preco": 4399.99,
+      "categoria": "Placa de Vídeo",
+      "estoque": 14,
+      "imagem": "/assets/imagemProdutos/61n6JjRZBGL.__AC_SY300_SX300_QL70_ML2_.jpg"
+    },
+    {
+      "id": "8",
+      "nome": "Placa de Vídeo RTX 3060",
+      "descricao": "Ideal para jogos em Full HD e streaming com DLSS.",
+      "preco": 2499.99,
+      "categoria": "Placa de Vídeo",
+      "estoque": 20,
+      "imagem": "/assets/imagemProdutos/6f5edc8893371c0f49afdf9c3cb7e317.webp"
+    },
+    {
+      "id": "9",
+      "nome": "Placa de Vídeo GTX 1660 Super",
+      "descricao": "Excelente custo-benefício para jogos atuais.",
+      "preco": 1599.99,
+      "categoria": "Placa de Vídeo",
+      "estoque": 25,
+      "imagem": "/assets/imagemProdutos/6f5edc8893371c0f49afdf9c3cb7e317.webp"
+    },
+    {
+      "id": "10",
+      "nome": "Placa de Vídeo RTX 4070 Ti",
+      "descricao": "Alto desempenho com 12GB GDDR6X e suporte a DLSS 3.",
+      "preco": 5999.99,
+      "categoria": "Placa de Vídeo",
+      "estoque": 10,
+      "imagem": "/assets/imagemProdutos/placa-de-video-rtx-4070-super-gigabyte-windforce-nvidia-geforce-12gb-gddr6-dlss-ray-tracing-gv-n407swf3-12gd_1707245338_g.webp"
+    },
+    {
+      "id": "11",
+      "nome": "Processador Intel i7 10700K",
+      "descricao": "Processador Intel i7 10700K com 8 núcleos e 16 threads.",
+      "preco": 2999.99,
+      "categoria": "Processador",
+      "estoque": 30,
+      "imagem": "/assets/imagemProdutos/Processador-Intel-Core-i7-10700K-3-80GHz_1695921695_g.webp"
+    },
+    {
+      "id": "12",
+      "nome": "Processador AMD Ryzen 5 5600X",
+      "descricao": "Alto desempenho com 6 núcleos e 12 threads.",
+      "preco": 1249.99,
+      "categoria": "Processador",
+      "estoque": 27,
+      "imagem": "/assets/imagemProdutos/51ld6RR8IrL.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+      "id": "13",
+      "nome": "Processador Intel Core i9 13900K",
+      "descricao": "Máxima performance para entusiastas e criadores.",
+      "preco": 3899.99,
+      "categoria": "Processador",
+      "estoque": 8,
+      "imagem": "/assets/imagemProdutos/processador-intel-core-i9-14900k-36-ghz-60ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900k_179835.jpg"
+    },
+    {
+      "id": "14",
+      "nome": "Processador AMD Ryzen 7 5800X",
+      "descricao": "Desempenho ideal para jogos e multitarefas.",
+      "preco": 1799.99,
+      "categoria": "Processador",
+      "estoque": 16,
+      "imagem": "/assets/imagemProdutos/51ld6RR8IrL.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+      "id": "15",
+      "nome": "Processador Intel Core i5 11400F",
+      "descricao": "Ótima opção intermediária para gamers.",
+      "preco": 1099.99,
+      "categoria": "Processador",
+      "estoque": 22,
+      "imagem": "/assets/imagemProdutos/51DY7a--LrL.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+      "id": "16",
+      "nome": "Teclado Mecânico Redragon Kumara",
+      "descricao": "Teclado mecânico ABNT2 com switches Outemu Blue.",
+      "preco": 249.99,
+      "categoria": "Teclado",
+      "estoque": 40,
+      "imagem": "/assets/imagemProdutos/93163_1_1523620161_gg.webp"
+    },
+    {
+      "id": "17",
+      "nome": "Teclado Logitech K380",
+      "descricao": "Teclado compacto e sem fio para múltiplos dispositivos.",
+      "preco": 199.99,
+      "categoria": "Teclado",
+      "estoque": 35,
+      "imagem": "/assets/imagemProdutos/download.jpg"
+    },
+    {
+      "id": "18",
+      "nome": "Teclado Razer Cynosa V2",
+      "descricao": "Teclado gamer com RGB personalizável.",
+      "preco": 349.99,
+      "categoria": "Teclado",
+      "estoque": 20,
+      "imagem": "/assets/imagemProdutos/download (1).jpg"
+    },
+    {
+      "id": "19",
+      "nome": "Teclado Mecânico Logitech G413",
+      "descricao": "Design minimalista com switches Romer-G.",
+      "preco": 399.99,
+      "categoria": "Teclado",
+      "estoque": 12,
+      "imagem": "/assets/imagemProdutos/Teclado-Mec-nico-Gamer-Logitech-G413-Carbon-Switch-Blue-Abnt2-920-009162_1738968637.webp"
+    },
+    {
+      "id": "20",
+      "nome": "Teclado Mecânico Corsair K70 RGB",
+      "descricao": "Teclado premium com estrutura em alumínio.",
+      "preco": 699.99,
+      "categoria": "Teclado",
+      "estoque": 10,
+      "imagem": "/assets/imagemProdutos/716-o5oFSjL._AC_UF894,1000_QL80_.jpg"
+    },
+    {
+      "id": "21",
+      "nome": "Mouse Logitech G203",
+      "descricao": "Mouse gamer com sensor preciso e RGB.",
+      "preco": 149.99,
+      "categoria": "Mouse",
+      "estoque": 25,
+      "imagem": "/assets/imagemProdutos/mouse-gamer-logitech-g203-rgb-lightsync-6-botoes-8000-dpi-preto-910-005793_1612880277_g.webp"
+    },
+    {
+      "id": "22",
+      "nome": "Mouse Razer DeathAdder V2",
+      "descricao": "Design ergonômico e sensor óptico de alta precisão.",
+      "preco": 299.99,
+      "categoria": "Mouse",
+      "estoque": 18,
+      "imagem": "/assets/imagemProdutos/8189uwDnMkL.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+      "id": "23",
+      "nome": "Mouse Gamer Redragon Cobra",
+      "descricao": "Mouse com DPI ajustável e iluminação RGB.",
+      "preco": 189.99,
+      "categoria": "Mouse",
+      "estoque": 30,
+      "imagem": "/assets/imagemProdutos/61saZHQI52L.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+      "id": "24",
+      "nome": "Mouse Sem Fio Logitech M170",
+      "descricao": "Mouse básico e portátil com conexão wireless.",
+      "preco": 99.99,
+      "categoria": "Mouse",
+      "estoque": 45,
+      "imagem": "/assets/imagemProdutos/D_NQ_NP_969208-MLU72627875418_112023-O.webp"
+    },
+    {
+      "id": "25",
+      "nome": "Mouse Gamer Logitech G502",
+      "descricao": "Mouse de alto desempenho com pesos ajustáveis.",
+      "preco": 399.99,
+      "categoria": "Mouse",
+      "estoque": 14,
+      "imagem": "/assets/imagemProdutos/mouse-gamer-logitech-g502-hero-16k-rgb-lightsync-11-botoes-16000-dpi-910-005550_1626297206_g.webp"
+    },
+    {
+      "id": "26",
+      "nome": "Headset HyperX Cloud Stinger",
+      "descricao": "Confortável, leve e com som de qualidade.",
+      "preco": 279.99,
+      "categoria": "Headset",
+      "estoque": 19,
+      "imagem": "/assets/imagemProdutos/Headset-Gamer-Hyperx-Cloud-Stinger-Conector-3-5mm-Hx-hscs-bk_1652124712_g.webp"
+    },
+    {
+      "id": "27",
+      "nome": "Headset Gamer Razer Kraken",
+      "descricao": "Som imersivo e microfone retrátil.",
+      "preco": 499.99,
+      "categoria": "Headset",
+      "estoque": 15,
+      "imagem": "/assets/imagemProdutos/51TzGmowjSL.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+      "id": "28",
+      "nome": "Headset Logitech G733",
+      "descricao": "Headset sem fio com iluminação RGB.",
+      "preco": 699.99,
+      "categoria": "Headset",
+      "estoque": 10,
+      "imagem": "/assets/imagemProdutos/71xNjrzG69L.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+      "id": "29",
+      "nome": "Headset JBL Quantum 100",
+      "descricao": "Qualidade JBL com microfone destacável.",
+      "preco": 249.99,
+      "categoria": "Headset",
+      "estoque": 20,
+      "imagem": "/assets/imagemProdutos/61KmVBD4ZfL.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+      "id": "30",
+      "nome": "Headset Corsair HS60 Pro",
+      "descricao": "Áudio surround e almofadas de memória.",
+      "preco": 379.99,
+      "categoria": "Headset",
+      "estoque": 11,
+      "imagem": "/assets/imagemProdutos/8169YUwXtdL.__AC_SX300_SY300_QL70_ML2_.jpg"
+    },
+    {
+      "id": "31",
+      "nome": "Mousepad Gamer RGB XL",
+      "descricao": "Superfície ampla com iluminação RGB.",
+      "preco": 159.99,
+      "categoria": "Mousepad",
+      "estoque": 25,
+      "imagem": "/assets/imagemProdutos/download (2).webp"
+    },
+    {
+      "id": "32",
+      "nome": "Mousepad SteelSeries QcK",
+      "descricao": "Superfície clássica com base antiderrapante.",
+      "preco": 99.99,
+      "categoria": "Mousepad",
+      "estoque": 30,
+      "imagem": "/assets/imagemProdutos/shopping.webp"
+    },
+    {
+      "id": "33",
+      "nome": "Mousepad Razer Goliathus Speed",
+      "descricao": "Foco em velocidade e precisão.",
+      "preco": 129.99,
+      "categoria": "Mousepad",
+      "estoque": 22,
+      "imagem": "/assets/imagemProdutos/shopping (1).webp"
+    },
+    {
+      "id": "34",
+      "nome": "Mousepad Redragon Flick",
+      "descricao": "Textura otimizada para todos os sensores.",
+      "preco": 79.99,
+      "categoria": "Mousepad",
+      "estoque": 35,
+      "imagem": "/assets/imagemProdutos/shopping.webp"
+    },
+    {
+      "id": "35",
+      "nome": "Mousepad Logitech G640",
+      "descricao": "Grande superfície com excelente aderência.",
+      "preco": 199.99,
+      "categoria": "Mousepad",
+      "estoque": 12,
+      "imagem": "/assets/imagemProdutos/shopping (2).webp"
+    },
+    {
+      "id": "36",
+      "nome": "PC Gamer Ryzen 5 5600G",
+      "descricao": "Com Vega Graphics, 16GB RAM, SSD 480GB. Ideal para jogos leves e tarefas diárias.",
+      "preco": 2599.99,
+      "categoria": "Desktop",
+      "estoque": 12,
+      "imagem": "/assets/imagemProdutos/shopping (2).webp"
+    },
+    {
+      "id": "37",
+      "nome": "PC Gamer Intel i5 12400F + RTX 3060",
+      "descricao": "Alto desempenho com 16GB RAM, SSD 1TB e placa de vídeo RTX 3060.",
+      "preco": 5899.99,
+      "categoria": "Desktop",
+      "estoque": 7,
+      "imagem": "/assets/imagemProdutos/shopping (2).webp"
+    },
+    {
+      "id": "38",
+      "nome": "PC Gamer AMD Ryzen 7 5800X + RX 6700 XT",
+      "descricao": "Setup robusto com 32GB RAM, SSD NVMe 1TB e RX 6700 XT.",
+      "preco": 7899.99,
+      "categoria": "Desktop",
+      "estoque": 5,
+      "imagem": "/assets/imagemProdutos/shopping (2).webp"
+    },
+    {
+      "id": "39",
+      "nome": "PC para Escritório Intel i3 10100",
+      "descricao": "Computador básico com 8GB RAM e SSD 240GB, ideal para tarefas de escritório.",
+      "preco": 1899.99,
+      "categoria": "Desktop",
+      "estoque": 20,
+      "imagem": "/assets/imagemProdutos/shopping (3).webp"
+    },
+    {
+      "id": "40",
+      "nome": "PC All in One Positivo 21.5''",
+      "descricao": "Tela Full HD, 8GB RAM, SSD 256GB. Solução compacta para estudos e home office.",
+      "preco": 2099.99,
+      "categoria": "Desktop",
+      "estoque": 10,
+      "imagemBase64": "data:image/webp;base64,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"
+    }
+  ],
+  "carrinho": [
+    {
+      "id": "1",
+      "customerId": 1,
+      "productId": "4",
+      "quantidade": 1,
+      "nome": "Monitor ASUS TUF 24'",
+      "price": 1099.99
+    },
+    {
+      "id": "2",
+      "customerId": 1,
+      "productId": "5",
+      "quantidade": 1,
+      "nome": "Monitor Dell P2419H 24'",
+      "price": 999.99
+    }
+  ],
+  "profiles": [
+    {
+      "id": "1",
+      "name": "CARLOS",
+      "lastName": "DE MELO",
+      "cpf": "93087444014",
+      "email": "carlos@gmail.com",
+      "password": "123",
+      "passwordRetry": "123"
+    }
+  ]
+}
