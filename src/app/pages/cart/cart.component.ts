@@ -4,11 +4,12 @@ import { CarrinhoService } from '../../core/carrinho';
 import { Carrinho } from '../../core/types/types';
 import { ProdutoService } from '../../core/produto';
 import { Router } from '@angular/router';
+import { ButtonComponent } from '../../shared/button/button.component';
 
 @Component({
 	selector: 'app-cart',
 	templateUrl: './cart.component.html',
-	imports: [CommonModule],
+	imports: [CommonModule, ButtonComponent],
 	styleUrls: ['./cart.component.css'],
 })
 export class CartComponent {

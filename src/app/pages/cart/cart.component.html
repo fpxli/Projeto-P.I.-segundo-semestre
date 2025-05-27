@@ -1,15 +1,41 @@
-<h2>Carrinho de Compras</h2>
+<!-- product-cart.component.html -->
+<section class="cart-page">
+	<h2 class="cart-page__title">Carrinho de Compras</h2>
 
-<div *ngIf="cartItems.length === 0">
-	<p>Seu carrinho está vazio.</p>
-</div>
+	<!-- Carrinho vazio -->
+	<div *ngIf="cartItems.length === 0" class="cart-page__empty">
+		Seu carrinho está vazio.
+	</div>
 
-<div *ngFor="let item of cartItems" class="cart-item">
-	<p>{{ item.nome }} - {{ item.quantidade }} x R$ {{ item.price }}</p>
-	<button (click)="removerDoCarrinho(item)">Remover</button>
-</div>
+	<!-- Lista de itens -->
+	<div *ngIf="cartItems.length > 0" class="cart-list">
+		<div *ngFor="let item of cartItems" class="cart-item">
+			<div class="item-details">
+				<span class="item-details__name">{{ item.nome }}</span>
+				<span class="item-details__quantity">
+					Quantidade: {{ item.quantidade }}
+				</span>
+			</div>
+			<div class="item-actions">
+				<span class="item-actions__price">
+					R$ {{ item.price | number : "1.2-2" }}
+				</span>
+				<button class="btn btn--remove" (click)="removerDoCarrinho(item)">
+					Remover
+				</button>
+			</div>
+		</div>
+	</div>
 
-<div *ngIf="cartItems.length > 0">
-	<h3>Total: R$ {{ calcularTotal() }}</h3>
-	<button (click)="finalizarCompra()">Finalizar Compra</button>
-</div>
+	<!-- Resumo e finalizar -->
+	<div *ngIf="cartItems.length > 0" class="cart-summary">
+		<div class="cart-summary__total">
+			Total: R$ {{ calcularTotal() | number : "1.2-2" }}
+		</div>
+		<app-button
+			label="Finalizar Compra"
+			class="btn btn--checkout"
+			(click)="finalizarCompra()"
+		></app-button>
+	</div>
+</section>
