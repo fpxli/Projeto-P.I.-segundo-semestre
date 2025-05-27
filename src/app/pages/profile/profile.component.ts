@@ -20,6 +20,7 @@ export class ProfileComponent implements OnInit {
 		cpf: '',
 		password: '',
 		passwordRetry: '',
+		foto: '',
 	};
 	mostrarSenha = false;
 	novaSenha = '';

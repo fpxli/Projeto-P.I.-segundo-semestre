@@ -9,4 +9,5 @@ export interface IUserRegister extends IUserLogin {
 	lastName: string;
 	cpf: string;
 	passwordRetry: string;
+	foto?: string;
 }
